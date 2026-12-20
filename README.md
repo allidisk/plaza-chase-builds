@@ -49,6 +49,6 @@ WASD move · Mouse camera · Space jump · Shift / left click dash · Q / right 
 
 ## Credits
 
-Art, sound and fonts by [Kenney](https://kenney.nl) (CC0). Steam support by
+Art and sound by [Kenney](https://kenney.nl) (CC0). Fonts: Titan One and Fredoka (SIL OFL). Steam support by
 [GodotSteam](https://godotsteam.com) (MIT). Made with [Godot Engine](https://godotengine.org) (MIT).
 Full notices are in `THIRD_PARTY_NOTICES.txt` inside each download.
