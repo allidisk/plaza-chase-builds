@@ -7,14 +7,27 @@ short "Spot" ping.
 
 ## Download
 
-**[Download the latest version for Windows](https://github.com/allidisk/plaza-chase-builds/releases/latest/download/PlazaChase-windows.zip)**
-([all releases](https://github.com/allidisk/plaza-chase-builds/releases))
+- **[Windows](https://github.com/allidisk/plaza-chase-builds/releases/latest/download/PlazaChase-windows.zip)** (64-bit)
+- **[Linux](https://github.com/allidisk/plaza-chase-builds/releases/latest/download/PlazaChase-linux.tar.gz)** (x86_64)
+- [All releases](https://github.com/allidisk/plaza-chase-builds/releases)
+
+### Windows
 
 1. Unzip it into a normal folder, such as Documents or Desktop. Avoid Program Files, because
    the game needs to be able to update itself.
 2. Run `PlazaChase.exe`. Keep the two `.dll` files next to it.
 3. The first time, Windows SmartScreen may warn about an unrecognized app. Click
    **More info → Run anyway**.
+
+### Linux
+
+```sh
+mkdir -p ~/PlazaChase
+tar -xzf PlazaChase-linux.tar.gz -C ~/PlazaChase
+~/PlazaChase/PlazaChase.x86_64
+```
+
+Keep the two `.so` files next to the game. For Steam features, run the native Linux Steam client.
 
 The game checks this page for a new version every time it starts and updates itself
 automatically.
